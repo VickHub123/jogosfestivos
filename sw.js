@@ -1,8 +1,8 @@
 const CACHE_NAME = 'meu-site-v1';
 const ASSETS = [
-  '/jogosfestivos/',
-  '/jogosfestivos/index.html'
-  '/jogosfestivos/indexgame.html'
+  '/',
+  '/index.html'
+  '/indexgame.html'
 ];
 
 self.addEventListener('install', (event) => {
